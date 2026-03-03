@@ -1,0 +1,6 @@
+# notebook checkpoint
+.ipynb_checkpoints/
+
+
+# environment variables file
+.env
